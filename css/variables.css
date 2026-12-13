@@ -1,0 +1,53 @@
+:root {
+  /* Цвета */
+  --color-bg: #0a0a0a;
+  --color-surface: #141414;
+  --color-surface-2: #1b1b1b;
+  --color-text: #e8e4dc;
+  --color-muted: #8a857c;
+  --color-accent: #ff2a1a;
+  --color-accent-soft: rgba(255, 42, 26, 0.16);
+  --color-money: #7c8f3f;
+  --color-line: #2a2a2a;
+
+  /* Тени-оттиски */
+  --shadow-hard: 4px 4px 0 #000;
+  --shadow-accent: 4px 4px 0 var(--color-accent);
+  --shadow-glow: 0 0 24px rgba(255, 42, 26, 0.35);
+
+  /* Шрифты */
+  --font-display: system-ui, "Arial Black", "Segoe UI", sans-serif;
+  --font-body: system-ui, "Segoe UI", Arial, sans-serif;
+
+  /* Размеры текста */
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: clamp(1.5rem, 3vw, 2rem);
+  --fs-2xl: clamp(2rem, 5vw, 3rem);
+  --fs-hero: clamp(3rem, 14vw, 9rem);
+
+  /* Отступы */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+
+  /* Каркас */
+  --radius: 4px;
+  --container: min(100% - 2rem, 1200px);
+  --header-h: 4rem;
+
+  /* Скорости */
+  --dur-fast: 0.2s;
+  --dur-slow: 0.45s;
+  --ease: ease;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Брейкпоинты (справочно, в media использовать значения): 480 / 768 / 1024 px */
+}

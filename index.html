@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>alihh1337 — маркетплейс андеграунд-вещей</title>
+  <meta name="description" content="Покупка и продажа одежды, обуви, техники и мерча в тёмной андеграунд-эстетике.">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body class="page">
+  <!-- Шапка сайта -->
+  <header class="header">
+    <div class="header__inner">
+      <a class="header__logo" href="#top" aria-label="alihh1337 — на главную">
+        <!-- Звезда логотипа -->
+        <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
+          <polygon fill="currentColor" points="9,1 10.94,6.33 16.61,6.53 12.14,10.02 13.7,15.47 9,12.3 4.3,15.47 5.86,10.02 1.39,6.53 7.06,6.33"/>
+        </svg>
+        <span class="header__logo-text">alihh1337</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <button class="nav__toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-nav">
+          <span class="nav__toggle-line"></span>
+          <span class="nav__toggle-line"></span>
+          <span class="nav__toggle-line"></span>
+        </button>
+        <ul class="nav__list" id="site-nav">
+          <li><a class="nav__link" href="#catalog">Каталог</a></li>
+          <li><a class="nav__link" href="#categories">Категории</a></li>
+          <li><a class="nav__link" href="#stats">Статистика</a></li>
+          <li><a class="nav__link nav__link--accent" href="#sell">Продать вещь</a></li>
+        </ul>
+      </nav>
+      <button class="header__fav" type="button" aria-label="Избранное">
+        <!-- Сердце избранного -->
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+          <path fill="currentColor" d="M10 17S3.4 12.9 3.4 8.3a3.9 3.9 0 0 1 6.6-2.7 3.9 3.9 0 0 1 6.6 2.7C16.6 12.9 10 17 10 17z"/>
+        </svg>
+        <span class="header__fav-count" id="fav-count">0</span>
+      </button>
+    </div>
+  </header>
+  <main class="main">
+    <section class="hero" id="top">
+      <div class="hero__inner">
+        <div class="hero__content">
+          <p class="hero__eyebrow">ЧЁРНЫЙ РЫНОК · EST. 2026</p>
+          <h1 class="hero__title"><span class="glitch__text" data-text="ALIHH1337">ALIHH1337</span></h1>
+          <p class="hero__subtitle">Покупай и продавай вещи с характером: готик-стритвир, техника и мерч — в одном тёмном месте, где сделки держат на честном слове.</p>
+          <div class="hero__actions">
+            <a class="hero__button hero__button--primary" href="#catalog">Смотреть товары</a>
+            <a class="hero__button hero__button--ghost" href="#sell">Продать вещь</a>
+          </div>
+          <ul class="hero__tags">
+            <li class="hero__tag">13 370 объявлений</li>
+            <li class="hero__tag">продавцы с проверкой</li>
+            <li class="hero__tag">24 города</li>
+          </ul>
+        </div>
+        <div class="hero__art" aria-hidden="true">
+          <svg class="hero__art-svg" viewBox="0 0 520 420" role="img" aria-label="Стилизованный жнец с косой на фоне звезды и купюр">
+            <polygon class="hero__art-star" fill="#1b1b1b" points="260,20 441,151 372,364 148,364 79,151"/>
+            <polygon class="hero__art-spark" fill="#ff2a1a" points="440,60 446,74 461,75 449,84 453,99 440,91 427,99 431,84 419,75 434,74"/>
+            <circle class="hero__art-splash" cx="92" cy="96" r="7" fill="#ff2a1a"/>
+            <circle class="hero__art-splash" cx="118" cy="72" r="4" fill="#ff2a1a"/>
+            <path class="hero__art-cloak" fill="#141414" stroke="#2a2a2a" stroke-width="4" d="M152 300c18-44 52-64 108-66 56 2 90 22 108 66l22 60H130z"/>
+            <path class="hero__art-hood" fill="#141414" stroke="#2a2a2a" stroke-width="4" d="M260 78C226 84 200 112 196 158l-8 78c22 16 46 24 72 24s50-8 72-24l-8-78c-4-46-30-74-64-80z"/>
+            <circle class="hero__art-skull" cx="260" cy="160" r="40" fill="#1b1b1b" stroke="#2a2a2a" stroke-width="3"/>
+            <path class="hero__art-eye" fill="#e8e4dc" d="M234 148q9-7 18 0-9 8-18 0z"/>
+            <path class="hero__art-eye" fill="#e8e4dc" d="M268 148q9-7 18 0-9 8-18 0z"/>
+            <path class="hero__art-handle" fill="none" stroke="#8a857c" stroke-width="9" stroke-linecap="round" d="M330 352 296 128"/>
+            <path class="hero__art-blade" fill="#e8e4dc" d="M296 128c14-40 50-62 96-58-26 14-46 36-54 64z"/>
+            <g class="hero__art-cash">
+              <g transform="rotate(-8 130 362)">
+                <rect x="70" y="332" width="120" height="58" rx="4" fill="#7c8f3f" stroke="#0a0a0a" stroke-width="3"/>
+                <text x="130" y="372" fill="#0a0a0a" font-family="sans-serif" font-size="40" font-weight="700" text-anchor="middle">$</text>
+              </g>
+              <g transform="rotate(6 260 356)">
+                <rect x="200" y="326" width="120" height="58" rx="4" fill="#7c8f3f" stroke="#0a0a0a" stroke-width="3"/>
+                <text x="260" y="366" fill="#0a0a0a" font-family="sans-serif" font-size="40" font-weight="700" text-anchor="middle">$</text>
+              </g>
+              <g transform="rotate(-4 390 360)">
+                <rect x="330" y="330" width="120" height="58" rx="4" fill="#7c8f3f" stroke="#0a0a0a" stroke-width="3"/>
+                <text x="390" y="370" fill="#0a0a0a" font-family="sans-serif" font-size="40" font-weight="700" text-anchor="middle">$</text>
+              </g>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+    <!-- Бегущая строка -->
+    <section class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span class="marquee__item">КУПИ</span>
+          <span class="marquee__item marquee__item--star">✦</span>
+          <span class="marquee__item">ПРОДАЙ</span>
+          <span class="marquee__item marquee__item--star">✦</span>
+          <span class="marquee__item">ОБМЕНИВАЙ</span>
+          <span class="marquee__item marquee__item--star">✦</span>
+          <span class="marquee__item">GOTH MONEY DRIP</span>
+          <span class="marquee__item marquee__item--star">✦</span>
+        </div>
+        <div class="marquee__group">
+          <span class="marquee__item">КУПИ</span>
+          <span class="marquee__item marquee__item--star">✦</span>
+          <span class="marquee__item">ПРОДАЙ</span>
+          <span class="marquee__item marquee__item--star">✦</span>
+          <span class="marquee__item">ОБМЕНИВАЙ</span>
+          <span class="marquee__item marquee__item--star">✦</span>
+          <span class="marquee__item">GOTH MONEY DRIP</span>
+          <span class="marquee__item marquee__item--star">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Категории -->
+    <section class="categories" id="categories">
+      <div class="categories__inner">
+        <h2 class="categories__title">Категории</h2>
+        <ul class="categories__list">
+          <li><button class="categories__item categories__item--active" type="button" data-filter="all" aria-pressed="true">Все</button></li>
+          <li><button class="categories__item" type="button" data-filter="clothes" aria-pressed="false">Одежда</button></li>
+          <li><button class="categories__item" type="button" data-filter="shoes" aria-pressed="false">Обувь</button></li>
+          <li><button class="categories__item" type="button" data-filter="accessories" aria-pressed="false">Аксессуары</button></li>
+          <li><button class="categories__item" type="button" data-filter="tech" aria-pressed="false">Техника</button></li>
+          <li><button class="categories__item" type="button" data-filter="merch" aria-pressed="false">Мерч</button></li>
+        </ul>
+        <p class="categories__hint">Фильтруй рынок: от косух до кассетников.</p>
+      </div>
+    </section>
+    <!-- Каталог -->
+    <section class="catalog" id="catalog">
+      <div class="catalog__inner">
+        <div class="catalog__head">
+          <h2 class="catalog__title">Свежие лоты</h2>
+          <p class="catalog__subtitle">Рынок обновляется каждый час. Берёшь — пока не забрали.</p>
+        </div>
+        <div class="catalog__toolbar">
+          <label class="catalog__search-label" for="catalog-search">
+            <span class="catalog__search-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+                <circle cx="9" cy="9" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m13.2 13.2 4.3 4.3"/>
+              </svg>
+            </span>
+          </label>
+          <input class="catalog__search" id="catalog-search" type="search" placeholder="Найти вещь, город, продавца..." aria-label="Поиск по каталогу">
+          <span class="catalog__count" id="catalog-count">8 лотов</span>
+        </div>
+        <div class="catalog__grid" id="catalog-grid">
+          <!-- Лот 1: худи -->
+          <article class="product-card" data-category="clothes" data-title="Худи Reaper" data-city="Москва" data-price="8900" data-seller="morgue_kid">
+            <figure class="product-card__media">
+              <button class="product-card__open" type="button" aria-label="Подробнее: Худи Reaper">
+                <svg viewBox="0 0 300 220" aria-hidden="true" focusable="false">
+                  <path fill="#141414" stroke="#e8e4dc" stroke-width="2" d="M96 86 122 54c8-10 16-16 28-16s20 6 28 16l26 32 18 66-24 8-12-40v64H114v-64l-12 40-24-8z"/>
+                  <path fill="#141414" stroke="#e8e4dc" stroke-width="2" d="M122 54c8-14 18-20 28-20s20 6 28 20c-8 10-18 15-28 15s-20-5-28-15z"/>
+                  <path fill="none" stroke="#e8e4dc" stroke-width="2" stroke-linecap="round" d="M138 72v20M162 72v20"/>
+                  <circle cx="150" cy="122" r="14" fill="none" stroke="#e8e4dc" stroke-width="2"/>
+                  <circle cx="145" cy="119" r="2.4" fill="#e8e4dc"/>
+                  <circle cx="155" cy="119" r="2.4" fill="#e8e4dc"/>
+                  <path fill="#e8e4dc" d="M144 127h12l-3 3h-6z"/>
+                  <polygon fill="#ff2a1a" points="196,92 200,102 211,103 202,110 205,120 196,114 187,120 190,110 181,103 192,102"/>
+                </svg>
+              </button>
+              <span class="badge badge--hot">ХИТ</span>
+              <button class="product-card__fav" type="button" aria-label="Добавить в избранное" aria-pressed="false">
+                <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+                  <path fill="currentColor" d="M9 15.5S2.8 11.4 2.8 7.1a3.4 3.4 0 0 1 6.2-2.1 3.4 3.4 0 0 1 6.2 2.1c0 4.3-6.2 8.4-6.2 8.4z"/>
+                </svg>
+              </button>
+            </figure>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Худи «Reaper»</h3>
+              <p class="product-card__price">8 900 ₽</p>
+              <p class="product-card__meta">Москва · morgue_kid</p>
+            </div>
+          </article>
+          <!-- Лот 2: косуха -->
+          <article class="product-card" data-category="clothes" data-title="Косуха с шипами" data-city="Санкт-Петербург" data-price="21000" data-seller="void_wear">
+            <figure class="product-card__media">
+              <button class="product-card__open" type="button" aria-label="Подробнее: Косуха с шипами">
+                <svg viewBox="0 0 300 220" aria-hidden="true" focusable="false">
+                  <path fill="#141414" stroke="#e8e4dc" stroke-width="2" d="M92 82 120 48l30 18 30-18 28 34 14 68-26 10-10-36v66h-72v-66l-10 36-26-10z"/>
+                  <path fill="#141414" stroke="#e8e4dc" stroke-width="2" d="M120 48l30 18-16 20z"/>
+                  <path fill="#141414" stroke="#e8e4dc" stroke-width="2" d="M180 48l-30 18 16 20z"/>
+                  <path fill="none" stroke="#e8e4dc" stroke-width="2" d="M150 66l10 124"/>
+                  <g fill="#ff2a1a">
+                    <polygon points="98,76 92,90 106,86"/>
+                    <polygon points="110,64 104,78 118,76"/>
+                    <polygon points="202,76 208,90 194,86"/>
+                    <polygon points="190,64 196,78 182,76"/>
+                  </g>
+                </svg>
+              </button>
+              <span class="badge badge--rare">РЕДКОСТЬ</span>
+              <button class="product-card__fav" type="button" aria-label="Добавить в избранное" aria-pressed="false">
+                <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+                  <path fill="currentColor" d="M9 15.5S2.8 11.4 2.8 7.1a3.4 3.4 0 0 1 6.2-2.1 3.4 3.4 0 0 1 6.2 2.1c0 4.3-6.2 8.4-6.2 8.4z"/>
+                </svg>
+              </button>
+            </figure>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Косуха с шипами</h3>
+              <p class="product-card__price">21 000 ₽</p>
+              <p class="product-card__meta">Санкт-Петербург · void_wear</p>
+            </div>
+          </article>
+          <!-- Лот 3: кроссовки -->
+          <article class="product-card" data-category="shoes" data-title="Кроссовки Coffin Runner" data-city="Казань" data-price="14500" data-seller="soles666">
+            <figure class="product-card__media">
+              <button class="product-card__open" type="button" aria-label="Подробнее: Кроссовки Coffin Runner">
+                <svg viewBox="0 0 300 220" aria-hidden="true" focusable="false">
+                  <path fill="#141414" stroke="#e8e4dc" stroke-width="2" d="M64 152c4-12 14-18 28-20l30-6 20-40c2-4 8-5 12-2l24 14 30 12c18 6 30 16 34 32 2 12-4 18-14 18H78c-10 0-16-6-14-18z"/>
+                  <path fill="none" stroke="#e8e4dc" stroke-width="3" stroke-linecap="round" d="M58 163c56 10 132 10 200 0"/>
+                  <path fill="none" stroke="#e8e4dc" stroke-width="2" stroke-linecap="round" d="M128 124l26 14M140 110l26 14M152 96l26 14"/>
+                  <polygon fill="#7c8f3f" points="198,132 214,132 220,140 206,156 192,140"/>
+                </svg>
+              </button>
+              <span class="badge badge--hot">ХИТ</span>
+              <button class="product-card__fav" type="button" aria-label="Добавить в избранное" aria-pressed="false">
+                <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+                  <path fill="currentColor" d="M9 15.5S2.8 11.4 2.8 7.1a3.4 3.4 0 0 1 6.2-2.1 3.4 3.4 0 0 1 6.2 2.1c0 4.3-6.2 8.4-6.2 8.4z"/>
+                </svg>
+              </button>
+            </figure>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Кроссовки «Coffin Runner»</h3>
+              <p class="product-card__price">14 500 ₽</p>
+              <p class="product-card__meta">Казань · soles666</p>
+            </div>
+          </article>
+          <!-- Лот 4: цепь -->
+          <article class="product-card" data-category="accessories" data-title="Цепь Memento Mori" data-city="Москва" data-price="6700" data-seller="silverghost">
+            <figure class="product-card__media">
+              <button class="product-card__open" type="button" aria-label="Подробнее: Цепь Memento Mori">
+                <svg viewBox="0 0 300 220" aria-hidden="true" focusable="false">
+                  <ellipse cx="150" cy="94" rx="60" ry="34" fill="none" stroke="#e8e4dc" stroke-width="4" stroke-dasharray="12 6"/>
+                  <path fill="none" stroke="#e8e4dc" stroke-width="3" d="M150 128v14"/>
+                  <circle cx="150" cy="160" r="22" fill="#e8e4dc"/>
+                  <path fill="#e8e4dc" d="M138 176h24l-4 14h-16z"/>
+                  <circle cx="142" cy="156" r="5" fill="#0a0a0a"/>
+                  <circle cx="158" cy="156" r="5" fill="#0a0a0a"/>
+                  <path fill="#0a0a0a" d="M150 162l-3 6h6z"/>
+                  <circle cx="150" cy="126" r="4" fill="#ff2a1a"/>
+                </svg>
+              </button>
+              <span class="badge badge--deal">ТОРГ</span>
+              <button class="product-card__fav" type="button" aria-label="Добавить в избранное" aria-pressed="false">
+                <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+                  <path fill="currentColor" d="M9 15.5S2.8 11.4 2.8 7.1a3.4 3.4 0 0 1 6.2-2.1 3.4 3.4 0 0 1 6.2 2.1c0 4.3-6.2 8.4-6.2 8.4z"/>
+                </svg>
+              </button>
+            </figure>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Цепь «Memento Mori»</h3>
+              <p class="product-card__price">6 700 ₽</p>
+              <p class="product-card__meta">Москва · silverghost</p>
+            </div>
+          </article>
+          <!-- Лот 5: винил -->
+          <article class="product-card" data-category="merch" data-title="Винил Memphis Nights 1994" data-city="Екатеринбург" data-price="4200" data-seller="tape_dealer">
+            <figure class="product-card__media">
+              <button class="product-card__open" type="button" aria-label="Подробнее: Винил Memphis Nights 1994">
+                <svg viewBox="0 0 300 220" aria-hidden="true" focusable="false">
+                  <circle cx="104" cy="110" r="62" fill="#141414" stroke="#e8e4dc" stroke-width="2"/>
+                  <circle cx="104" cy="110" r="46" fill="#0a0a0a" stroke="#e8e4dc" stroke-width="1"/>
+                  <circle cx="104" cy="110" r="16" fill="#ff2a1a"/>
+                  <circle cx="104" cy="110" r="4" fill="#0a0a0a"/>
+                  <rect x="168" y="62" width="96" height="96" fill="#1b1b1b" stroke="#e8e4dc" stroke-width="2"/>
+                  <polygon fill="#2a2a2a" points="168,62 264,158 240,158 168,86"/>
+                  <path fill="none" stroke="#e8e4dc" stroke-width="1.5" d="M168 158 216 110 264 158"/>
+                </svg>
+              </button>
+              <span class="badge badge--rare">РЕДКОСТЬ</span>
+              <button class="product-card__fav" type="button" aria-label="Добавить в избранное" aria-pressed="false">
+                <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+                  <path fill="currentColor" d="M9 15.5S2.8 11.4 2.8 7.1a3.4 3.4 0 0 1 6.2-2.1 3.4 3.4 0 0 1 6.2 2.1c0 4.3-6.2 8.4-6.2 8.4z"/>
+                </svg>
+              </button>
+            </figure>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Винил «Memphis Nights 1994»</h3>
+              <p class="product-card__price">4 200 ₽</p>
+              <p class="product-card__meta">Екатеринбург · tape_dealer</p>
+            </div>
+          </article>
+          <!-- Лот 6: печатка -->
+          <article class="product-card" data-category="accessories" data-title="Печатка 666" data-city="Новосибирск" data-price="3300" data-seller="hex_ring">
+            <figure class="product-card__media">
+              <button class="product-card__open" type="button" aria-label="Подробнее: Печатка 666">
+                <svg viewBox="0 0 300 220" aria-hidden="true" focusable="false">
+                  <ellipse cx="150" cy="138" rx="54" ry="46" fill="none" stroke="#e8e4dc" stroke-width="6"/>
+                  <rect x="118" y="62" width="64" height="42" rx="4" fill="#141414" stroke="#e8e4dc" stroke-width="2"/>
+                  <text x="150" y="92" fill="#ff2a1a" font-family="sans-serif" font-size="24" font-weight="700" text-anchor="middle">666</text>
+                  <polygon fill="#e8e4dc" points="86,52 89,60 98,61 91,67 93,76 86,71 79,76 81,67 74,61 83,60"/>
+                  <polygon fill="#e8e4dc" points="222,44 224,50 230,51 225,55 227,61 222,58 217,61 219,55 214,51 220,50"/>
+                  <polygon fill="#ff2a1a" points="238,108 240,114 246,115 241,119 243,125 238,122 233,125 235,119 230,115 236,114"/>
+                </svg>
+              </button>
+              <button class="product-card__fav" type="button" aria-label="Добавить в избранное" aria-pressed="false">
+                <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+                  <path fill="currentColor" d="M9 15.5S2.8 11.4 2.8 7.1a3.4 3.4 0 0 1 6.2-2.1 3.4 3.4 0 0 1 6.2 2.1c0 4.3-6.2 8.4-6.2 8.4z"/>
+                </svg>
+              </button>
+            </figure>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Печатка «666»</h3>
+              <p class="product-card__price">3 300 ₽</p>
+              <p class="product-card__meta">Новосибирск · hex_ring</p>
+            </div>
+          </article>
+          <!-- Лот 7: бандана -->
+          <article class="product-card" data-category="clothes" data-title="Бандана Grim Reaper" data-city="Москва" data-price="1800" data-seller="grim_fit">
+            <figure class="product-card__media">
+              <button class="product-card__open" type="button" aria-label="Подробнее: Бандана Grim Reaper">
+                <svg viewBox="0 0 300 220" aria-hidden="true" focusable="false">
+                  <path fill="#141414" stroke="#e8e4dc" stroke-width="2" d="M150 44 262 176H38z"/>
+                  <circle cx="150" cy="52" r="7" fill="#141414" stroke="#e8e4dc" stroke-width="2"/>
+                  <circle cx="256" cy="172" r="7" fill="#141414" stroke="#e8e4dc" stroke-width="2"/>
+                  <circle cx="44" cy="172" r="7" fill="#141414" stroke="#e8e4dc" stroke-width="2"/>
+                  <path fill="none" stroke="#e8e4dc" stroke-width="2" stroke-linecap="round" d="M150 60v10M252 164l-6 4M48 164l6 4"/>
+                  <g fill="#e8e4dc">
+                    <circle cx="76" cy="158" r="2"/><circle cx="94" cy="152" r="2"/><circle cx="112" cy="160" r="2"/>
+                    <circle cx="188" cy="160" r="2"/><circle cx="206" cy="152" r="2"/><circle cx="224" cy="158" r="2"/>
+                    <circle cx="132" cy="166" r="2"/><circle cx="150" cy="160" r="2"/><circle cx="168" cy="166" r="2"/>
+                  </g>
+                  <path fill="none" stroke="#e8e4dc" stroke-width="2" d="M150 92c-12 2-18 10-18 22h36c0-12-6-20-18-22z"/>
+                  <circle cx="150" cy="106" r="5" fill="#e8e4dc"/>
+                  <path fill="none" stroke="#e8e4dc" stroke-width="2" stroke-linecap="round" d="M168 118 166 88"/>
+                  <path fill="#e8e4dc" d="M166 88c8-9 16-12 24-10-6 3-11 8-14 14z"/>
+                </svg>
+              </button>
+              <span class="badge badge--deal">ТОРГ</span>
+              <button class="product-card__fav" type="button" aria-label="Добавить в избранное" aria-pressed="false">
+                <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+                  <path fill="currentColor" d="M9 15.5S2.8 11.4 2.8 7.1a3.4 3.4 0 0 1 6.2-2.1 3.4 3.4 0 0 1 6.2 2.1c0 4.3-6.2 8.4-6.2 8.4z"/>
+                </svg>
+              </button>
+            </figure>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Бандана «Grim Reaper»</h3>
+              <p class="product-card__price">1 800 ₽</p>
+              <p class="product-card__meta">Москва · grim_fit</p>
+            </div>
+          </article>
+          <!-- Лот 8: кассетный плеер -->
+          <article class="product-card" data-category="tech" data-title="Кассетный плеер Sony Walkman" data-city="Санкт-Петербург" data-price="9600" data-seller="noise_boy">
+            <figure class="product-card__media">
+              <button class="product-card__open" type="button" aria-label="Подробнее: Кассетный плеер Sony Walkman">
+                <svg viewBox="0 0 300 220" aria-hidden="true" focusable="false">
+                  <rect x="52" y="54" width="196" height="126" rx="14" fill="#141414" stroke="#e8e4dc" stroke-width="2"/>
+                  <rect x="76" y="72" width="148" height="60" rx="6" fill="#0a0a0a" stroke="#e8e4dc" stroke-width="2"/>
+                  <circle cx="118" cy="102" r="15" fill="none" stroke="#e8e4dc" stroke-width="2"/>
+                  <circle cx="118" cy="102" r="4" fill="#e8e4dc"/>
+                  <circle cx="182" cy="102" r="15" fill="none" stroke="#e8e4dc" stroke-width="2"/>
+                  <circle cx="182" cy="102" r="4" fill="#e8e4dc"/>
+                  <path fill="none" stroke="#e8e4dc" stroke-width="2" stroke-linecap="round" d="M133 102h34"/>
+                  <polygon fill="#ff2a1a" points="96,146 108,153 96,160"/>
+                  <rect x="118" y="146" width="12" height="14" fill="#ff2a1a"/>
+                  <rect x="136" y="146" width="12" height="14" fill="#ff2a1a"/>
+                  <polygon fill="#ff2a1a" points="204,146 192,153 204,160"/>
+                  <g fill="#e8e4dc">
+                    <circle cx="230" cy="70" r="1.6"/><circle cx="236" cy="70" r="1.6"/><circle cx="242" cy="70" r="1.6"/>
+                    <circle cx="230" cy="77" r="1.6"/><circle cx="236" cy="77" r="1.6"/><circle cx="242" cy="77" r="1.6"/>
+                  </g>
+                </svg>
+              </button>
+              <button class="product-card__fav" type="button" aria-label="Добавить в избранное" aria-pressed="false">
+                <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+                  <path fill="currentColor" d="M9 15.5S2.8 11.4 2.8 7.1a3.4 3.4 0 0 1 6.2-2.1 3.4 3.4 0 0 1 6.2 2.1c0 4.3-6.2 8.4-6.2 8.4z"/>
+                </svg>
+              </button>
+            </figure>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Кассетный плеер «Sony Walkman»</h3>
+              <p class="product-card__price">9 600 ₽</p>
+              <p class="product-card__meta">Санкт-Петербург · noise_boy</p>
+            </div>
+          </article>
+        </div>
+        <p class="catalog__empty catalog__empty--hidden" id="catalog-empty">Ничего не найдено. Ослабь фильтры.</p>
+      </div>
+    </section>
+    <!-- Модальное окно товара -->
+    <dialog class="modal" id="product-modal" aria-labelledby="modal-title">
+      <div class="modal__dialog">
+        <button class="modal__close" type="button" aria-label="Закрыть окно" data-close>
+          <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+            <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 4l12 12M16 4L4 16"/>
+          </svg>
+        </button>
+        <div class="modal__media" id="modal-media" aria-hidden="true">
+          <svg viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+            <path fill="#e8e4dc" d="M60 8C33 8 12 27 12 53c0 15 7 26 18 33v14c0 4 3 7 7 7h6l3 9h28l3-9h6c4 0 7-3 7-7V86c11-7 18-18 18-33C108 27 87 8 60 8z"/>
+            <circle cx="43" cy="50" r="11" fill="#0a0a0a"/>
+            <circle cx="77" cy="50" r="11" fill="#0a0a0a"/>
+            <path fill="#0a0a0a" d="M60 62l-7 14h14z"/>
+            <path fill="none" stroke="#0a0a0a" stroke-width="3" stroke-linecap="round" d="M46 92v12M60 92v12M74 92v12"/>
+          </svg>
+        </div>
+        <p class="modal__category" id="modal-category">Одежда</p>
+        <h2 class="modal__title" id="modal-title">Название лота</h2>
+        <p class="modal__price" id="modal-price">— ₽</p>
+        <p class="modal__desc">Продавец проверен: фото реальные, история сделок чистая. Торг уместен, отправка в другие города.</p>
+        <p class="modal__meta" id="modal-meta">Город · продавец</p>
+        <div class="modal__actions">
+          <a class="modal__cta" href="#sell">Написать продавцу</a>
+          <button class="modal__fav" type="button" aria-label="Добавить в избранное" aria-pressed="false">
+            <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+              <path fill="currentColor" d="M9 15.5S2.8 11.4 2.8 7.1a3.4 3.4 0 0 1 6.2-2.1 3.4 3.4 0 0 1 6.2 2.1c0 4.3-6.2 8.4-6.2 8.4z"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </dialog>
+    <!-- Статистика -->
+    <section class="stats" id="stats">
+      <div class="stats__inner">
+        <h2 class="stats__title">Рынок не спит</h2>
+        <dl class="stats__list">
+          <div class="stats__item"><dt class="stats__label">объявлений</dt><dd class="stats__value" data-target="13370">13 370</dd></div>
+          <div class="stats__item"><dt class="stats__label">продавцов</dt><dd class="stats__value" data-target="4200">4 200</dd></div>
+          <div class="stats__item"><dt class="stats__label">города</dt><dd class="stats__value" data-target="24">24</dd></div>
+          <div class="stats__item"><dt class="stats__label">сделок без споров</dt><dd class="stats__value" data-target="98" data-suffix="%">98</dd></div>
+        </dl>
+      </div>
+    </section>
+    <!-- Продать вещь -->
+    <section class="cta" id="sell">
+      <div class="cta__inner">
+        <h2 class="cta__title">Продать вещь</h2>
+        <p class="cta__text">Доставай из шкафа то, что больше не носишь. Выставляй лот за минуту — покупатели уже тут.</p>
+        <form class="cta__form" id="sell-form">
+          <label class="cta__field">
+            <span class="cta__label">Что продаём</span>
+            <input class="cta__input" type="text" name="item" placeholder="Например, косуха с шипами" required>
+          </label>
+          <label class="cta__field">
+            <span class="cta__label">Телефон</span>
+            <input class="cta__input" type="tel" name="phone" placeholder="+7 999 000-00-00" required>
+          </label>
+          <button class="cta__submit" type="submit">Выставить лот</button>
+        </form>
+        <p class="cta__note" id="sell-note" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <a class="footer__logo" href="#top">alihh1337</a>
+        <nav class="footer__nav" aria-label="Навигация в подвале">
+          <a class="footer__link" href="#catalog">Каталог</a>
+          <a class="footer__link" href="#categories">Категории</a>
+          <a class="footer__link" href="#stats">Статистика</a>
+          <a class="footer__link" href="#sell">Продать вещь</a>
+        </nav>
+      </div>
+      <form class="footer__form" id="subscribe-form">
+        <label class="footer__label" for="subscribe-email">Дропы и закрытые лоты — раз в неделю</label>
+        <div class="footer__row">
+          <input class="footer__input" id="subscribe-email" type="email" name="email" placeholder="твоя@почта.ru" required>
+          <button class="footer__submit" type="submit">Подписаться</button>
+        </div>
+        <p class="footer__note" id="subscribe-note" role="status" aria-live="polite"></p>
+      </form>
+      <div class="footer__bottom">
+        <p class="footer__copy">© <span id="year">2026</span> alihh1337. Все права защищены.</p>
+        <p class="footer__disclaimer">Сайт-концепт. Эстетика вдохновлена андеграунд-культурой.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
